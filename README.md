@@ -1,15 +1,15 @@
 # Olá, eu sou o Vinicius Vasconcelos Pereira! 
 
 ### De Gerente Bancário a Engenheiro de Software
-Após uma jornada de mais de 10 anos no setor financeiro (Santander), uni minha experiência de negócios à tecnologia. Atualmente, atuo como Junior Software Engineer na Cognizant, alocado no projeto do Banco Cargill, onde sou responsável pelo suporte e sustentação de todas as aplicações da instituição, garantindo a estabilidade de sistemas críticos.
+Após uma jornada de mais de 12 anos no setor financeiro (Santander), uni minha experiência de negócios à tecnologia. Atualmente, atuo como Junior Software Engineer na Cognizant, alocado no projeto ERP Cargill, onde sou responsável pelo suporte e sustentação de aplicações nivel LATAM, garantindo a estabilidade de sistemas críticos.
 
 ---
 
 ### No que estou trabalhando agora:
-- Cursando MBA em Business Intelligence e Graduação em Análise e Desenvolvimento de Sistemas.
-- Reconhecimento Facial (Python): Sistema de segurança utilizando bibliotecas de visão computacional.
+- MBA em Business Intelligence concluido e Graduação em Análise e Desenvolvimento de Sistemas.
+- Engenharia de Dados: Databricks (Medallion / Delta Lake), ETL, modelagem e qualidade de dados.
 - Sistema Bancário & BI: Integração completa entre SQL Server e Python (CustomTkinter), com automação de cadastros e geração de relatórios dinâmicos.
-- Dashboards Inteligentes: Criação de visões analíticas com Pandas e Matplotlib para monitoramento de dados em tempo real.
+- Projetos: pipeline ETL do Congresso, API SAEB, sistema bancário em Python + SQL e agente Text-to-SQL com LangChain
 - Nerd de Gravata: Construindo meu portal pessoal para documentar essa jornada técnica.
 
 ---
