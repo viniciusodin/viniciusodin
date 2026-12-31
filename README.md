@@ -6,6 +6,7 @@ Após uma jornada de mais de 12 anos no setor financeiro (Santander), uni minha 
 ---
 
 ### No que estou trabalhando agora:
+- **EVA — Assistente pessoal de voz**: construindo minha própria assistente em português brasileiro com Home Assistant, Whisper e Piper locais, palavra de ativação "Hey Eva" treinada por mim e futuro corpo em ESP32-S3 com tela redonda. Projeto aberto: https://github.com/viniciusodin/eva-assistente-pessoal
 - MBA em Business Intelligence concluido e Graduação em Análise e Desenvolvimento de Sistemas.
 - Engenharia de Dados: Databricks (Medallion / Delta Lake), ETL, modelagem e qualidade de dados.
 - Sistema Bancário & BI: Integração completa entre SQL Server e Python (CustomTkinter), com automação de cadastros e geração de relatórios dinâmicos.
@@ -33,6 +34,6 @@ Após uma jornada de mais de 12 anos no setor financeiro (Santander), uni minha 
 ### Vamos conversar?
 - **LinkedIn:** [Conecte-se comigo](https://www.linkedin.com/in/vinicius-v-317629183)
 - **Localização:** Mogi das Cruzes, SP - Brasil 🇧🇷
-- **Hobby:** World War Z no PS5 e atualmente Lendo "O Nome do Vento".
+- **Hobby:** Jogando GTA 6 e atualmente lendo "Encontro com Rama".
 
 *Curiosidade: Sim, eu ainda uso a gravata (pelo menos na marca pessoal)!*
