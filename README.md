@@ -7,34 +7,35 @@ Após uma jornada de mais de 12 anos no setor financeiro (Santander), uni minha 
 
 ### No que estou trabalhando agora:
 - **EVA – Assistente pessoal de voz**: construindo minha própria assistente em português brasileiro com Home Assistant, Whisper, TTS e LLMs locais.
-- **Automação com IA**: experimentos com agentes, integrações via API e fluxos inteligentes para o dia a dia.
-- **DevOps & Infra**: pipelines CI/CD, containers Docker, servidores Linux e monitoramento.
+- **MBA em Engenharia de Dados**: especializando-me em arquitetura de dados, pipelines ETL/ELT e soluções em nuvem.
+- **Automação & IA**: Criando ferramentas para otimizar rotinas de suporte e análise de dados.
+- **Estudos Contínuos**: Aprofundando conhecimentos em Python, SQL e novas tecnologias.
 
 ---
 
-### Minha Stack Principal
+### Minha Stack Tecnológica
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- **Linguagens**: Python, SQL, Java, JavaScript
-- **Bancos de Dados**: SQL Server, Oracle, MySQL, PostgreSQL, SQLite
-- **Infraestrutura**: Linux, Docker, GitHub Actions, Azure DevOps
-- **Dados & IA**: Power BI, Pandas, APIs REST, LLMs, Home Assistant
+- **Linguagens:** Python, SQL, Java
+- **Bancos de Dados:** SQL Server, Oracle
+- **Sistemas Operacionais:** Linux
+- **Ferramentas:** Git, GitHub
 
 ---
 
-### Quando não estou codando
+### Quando não estou codando...
 
-🏍️ Motoqueiro nas horas vagas, entusiasta de tecnologia e sempre em busca de novos projetos para automatizar a vida.
+Você pode me encontrar curtindo uma boa série, explorando novos jogos (ansioso pelo GTA 6!) ou pilotando minha moto por aí.
 
 ---
 
-📍 **Localização**: Brasil
+### Vamos conversar?
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-vasconcelos-pereira/)
+📍 Mogi das Cruzes - SP
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-vasconcelos-pereira/)
